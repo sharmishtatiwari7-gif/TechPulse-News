@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechPulse News | Latest Tech Headlines 2026</title>
+    <style>
+        /* General Reset & Styles */
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Inter', Arial, sans-serif; line-height: 1.6; color: #333; background-color: #f0f2f5; }
+        
+        /* Navigation */
+        header { background: #1a237e; color: #fff; padding: 1rem 0; position: sticky; top: 0; z-index: 1000; }
+        .nav-container { max-width: 1100px; margin: auto; display: flex; justify-content: space-between; align-items: center; padding: 0 20px; }
+        .logo { font-size: 1.5rem; font-weight: bold; letter-spacing: 1px; }
+        nav a { color: white; text-decoration: none; margin-left: 20px; font-weight: 500; transition: 0.3s; }
+        nav a:hover { color: #64ffda; }
+
+        /* Hero Section */
+        .hero { background: #283593; color: white; padding: 60px 20px; text-align: center; }
+        .hero h1 { font-size: 2.5rem; margin-bottom: 10px; }
+        .hero p { font-size: 1.1rem; opacity: 0.9; }
+
+        /* Main Content */
+        .container { max-width: 1100px; margin: 30px auto; padding: 0 20px; }
+        h2 { margin-bottom: 20px; color: #1a237e; border-bottom: 2px solid #1a237e; display: inline-block; padding-bottom: 5px; }
+
+        /* Category Grid */
+        .category-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; margin-bottom: 40px; }
+        .category-card { background: white; padding: 25px; border-radius: 10px; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.05); transition: 0.3s; border-top: 4px solid #3f51b5; }
+        .category-card:hover { transform: translateY(-5px); box-shadow: 0 6px 12px rgba(0,0,0,0.1); }
+        .category-card h3 { margin-bottom: 10px; color: #3f51b5; }
+
+        /* News Section */
+        .news-item { background: white; padding: 20px; border-radius: 8px; margin-bottom: 15px; border-left: 5px solid #64ffda; box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+        .news-item span { font-size: 0.8rem; color: #777; font-weight: bold; text-transform: uppercase; }
+        .news-item h4 { margin: 5px 0; color: #222; }
+        
+        /* Footer */
+        footer { background: #1a237e; color: white; text-align: center; padding: 30px; margin-top: 50px; }
+        .cta-btn { display: inline-block; background: #64ffda; color: #1a237e; padding: 12px 25px; text-decoration: none; border-radius: 25px; font-weight: bold; margin-top: 20px; transition: 0.3s; }
+        .cta-btn:hover { background: #fff; transform: scale(1.05); }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-container { flex-direction: column; gap: 10px; }
+            .hero h1 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo">TechPulse News</div>
+            <nav>
+                <a href="#">Home</a>
+                <a href="#latest">Latest News</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="hero">
+        <h1>Welcome to TechPulse News</h1>
+        <p>Your trusted source for technology breakthroughs in 2026.</p>
+        <a href="#latest" class="cta-btn">Read Latest News</a>
+    </div>
+
+    <div class="container">
+        <section id="categories">
+            <h2>Explore Categories</h2>
+            <div class="category-grid">
+                <div class="category-card">
+                    <h3>AI News</h3>
+                    <p>Machine learning, neural networks, and agentic AI.</p>
+                </div>
+                <div class="category-card">
+                    <h3>Mobile Tech</h3>
+                    <p>Next-gen foldables and 6G connectivity updates.</p>
+                </div>
+                <div class="category-card">
+                    <h3>Space & Science</h3>
+                    <p>Quantum breakthroughs and deep space exploration.</p>
+                </div>
+                <div class="category-card">
+                    <h3>Cyber Security</h3>
+                    <p>Protecting data in a hyper-connected world.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="latest">
+            <h2>Latest Headlines (May 2026)</h2>
+            
+            <div class="news-item">
+                <span>AI & Computing</span>
+                <h4>New Brain-like Chip Slashes AI Energy Consumption by 70%</h4>
+                <p>Researchers unveil hafnium oxide-based nanoelectronics that mimic human neurons for ultra-efficient processing.</p>
+            </div>
+
+            <div class="news-item">
+                <span>Space Science</span>
+                <h4>Atmosphere Detected on Icy Celestial Body Beyond Neptune</h4>
+                <p>Astronomers confirm a new atmosphere on a Kuiper Belt object, marking a major milestone in solar system mapping.</p>
+            </div>
+
+            <div class="news-item">
+                <span>Cyber Security</span>
+                <h4>Government Launches 'Cell Broadcast Alert System' for Real-Time Warnings</h4>
+                <p>A nationwide mobile-based emergency communication system goes live to protect citizens during disasters.</p>
+            </div>
+
+            <div class="news-item">
+                <span>Quantum Physics</span>
+                <h4>Oxford Physicists Achieve First-Ever "Quadsqueezing" Breakthrough</h4>
+                <p>A new level of control over quantum systems opens doors for the next generation of stable quantum computers.</p>
+            </div>
+        </section>
+    </div>
+
+    <footer id="contact">
+        <p>&copy; 2026 TechPulse News | Global Technology Journalism</p>
+        <p style="font-size: 0.8rem; margin-top: 10px; opacity: 0.7;">Contact us: info@techpulsenews.com</p>
+    </footer>
+
+</body>
+</html>
